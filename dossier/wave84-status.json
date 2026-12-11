@@ -1,0 +1,9 @@
+{
+  "job": "RT-CONDITIONS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Bitemporal benchmarking of three deterministic P64 forecast tensor series against twelve invented adult-reference biological observations. Anatomical context is inherited from the admitted dissection chart.",
+  "openScope": "Engineering benchmark and anatomy teaching scope. Synthetic independent outcomes and hand-set forecast values aid pipeline verification. Empirical individual calibration, clinical decision-making, real natural-person data, intervention efficacy and operational Sanctuary integration remain outside this release. All identities are invented. Anatomical specimens are normal-reference teaching crops with a finite open cystic ostium and separate limited renal urine and blood spaces. The selected axial cystic aperture is genuine. The sampled neck field admits a shortcut through the oblique wall and does not establish complete fluid-boundary integrity.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave71\\rt-conditions-wellfair-scoring-r3"
+}

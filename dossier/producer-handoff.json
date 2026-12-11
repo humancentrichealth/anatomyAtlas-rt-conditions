@@ -1,0 +1,895 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3",
+  "job": "RT-CONDITIONS",
+  "producer": "w71-p7-wellfair-longitudinal-benchmark",
+  "memberKey": "outputs/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.10d",
+  "scope": "Bitemporal benchmarking of three deterministic P64 forecast tensor series against twelve invented adult-reference biological observations. Anatomical context is inherited from the admitted Wave 68 dissection chart.",
+  "openScope": "Engineering benchmark and anatomy teaching scope. Synthetic independent outcomes and hand-set forecast values aid pipeline verification. Empirical individual calibration, clinical decision-making, real natural-person data, intervention efficacy and operational Sanctuary integration remain outside this release. All identities are invented. Anatomical specimens are normal-reference teaching crops with a finite open cystic ostium and separate limited renal urine and blood spaces.",
+  "identity": {
+    "sha256": "773ce612a2b788ff12409ae5e97aeef3e53dcb856b5fe981bca23048f0e4eb85",
+    "archetype_entity_id": "3a4947929e434b05a8dbe1cfeb906203",
+    "bytes": 577664,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 284722,
+      "0x07": 154,
+      "0x08": 6699,
+      "0x0f": 448,
+      "0x10": 608,
+      "0x12": 64,
+      "0x18": 284608
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 15821,
+    "mesh_triangle_count": 31626
+  },
+  "reopenMatch": true,
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/strict/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.hmc",
+    "sha256": "eddf7b5112cb8c2dc323ddb70ef4f1662850fac76b065a4ceae6473288cc1bb1",
+    "bytes": 11402728
+  },
+  "threeViews": {
+    "front": {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/front-view-assumed.png",
+      "sha256": "73afb7a27008a72e68266d398591ba4f334a000a64c413bf1276d74fa91fac90",
+      "bytes": 249484
+    },
+    "side": {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/side-view-assumed.png",
+      "sha256": "0abee97043eef7c8d365b1f7b92a453e48f4440f2f8e716a41a0013bb7151a77",
+      "bytes": 212528
+    },
+    "threeQuarter": {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/three-quarter-view-assumed.png",
+      "sha256": "748a6bbbdc13dc8833886e52ccae9da11ba36b729c60fb9d47244a3a292258e7",
+      "bytes": 250464
+    }
+  },
+  "byHypothesis": {
+    "signal-responsive": {
+      "count": 12,
+      "observedPositive": 6,
+      "brierMean": 0.08934127899525823,
+      "brierTotal": 1.0720953479430988,
+      "logLikelihoodMean": -0.3446549141425926,
+      "logLikelihoodTotal": -4.135858969711111,
+      "missedWindowPoints": 3,
+      "falseAlertPoints": 0
+    },
+    "steady-baseline": {
+      "count": 12,
+      "observedPositive": 6,
+      "brierMean": 0.2000717672689991,
+      "brierTotal": 2.4008612072279893,
+      "logLikelihoodMean": -0.5921565203371143,
+      "logLikelihoodTotal": -7.105878244045372,
+      "missedWindowPoints": 6,
+      "falseAlertPoints": 0
+    },
+    "inverse-response": {
+      "count": 12,
+      "observedPositive": 6,
+      "brierMean": 0.50320133282071,
+      "brierTotal": 6.03841599384852,
+      "logLikelihoodMean": -1.2510585300155708,
+      "logLikelihoodTotal": -15.01270236018685,
+      "missedWindowPoints": 6,
+      "falseAlertPoints": 5
+    }
+  },
+  "arithmeticTotals": {
+    "count": 36,
+    "observedPositive": 18,
+    "brierMean": 0.26420479302832245,
+    "brierTotal": 9.511372549019608,
+    "logLikelihoodMean": -0.7292899881650926,
+    "logLikelihoodTotal": -26.254439573943333,
+    "missedWindowPoints": 15,
+    "falseAlertPoints": 5
+  },
+  "bitemporalDenominator": {
+    "uniqueEpisodes": 12,
+    "scoredForecastOutcomePairs": 36
+  },
+  "nativeAnatomicalPicks": [
+    {
+      "sectionKey": "axial-gallbladder-fundus-neck",
+      "label": "Exact axial gallbladder body and fundus-to-neck reference",
+      "plane_abcd": [
+        0,
+        1,
+        0,
+        -0.0531
+      ],
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#hepatobiliary-gallbladder-cystic-duct-lumen",
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#hepatobiliary-gallbladder-cystic-duct-lumen",
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              -0.03438004867351295,
+              0.0531,
+              0.017960114523760107
+            ],
+            "areaMm2": 206.4200423755,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 206.4200423755
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.034390290638192066,
+              0.0531,
+              0.0179470579435809
+            ],
+            "areaMm2": 364.346273484
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              -0.03438004867351295,
+              0.0531,
+              0.017960114523760107
+            ],
+            "areaMm2": 206.4200423755
+          }
+        ],
+        "netTissueAreaMm2": 157.9262311085
+      },
+      "reportedLumen": [
+        {
+          "first_index": 572868,
+          "index_count": 11076,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#hepatobiliary-gallbladder-cystic-duct-lumen",
+          "semantic_id_hex": "0377d0b632323b0e",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 563226,
+          "index_count": 9642,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#adult-organ-inquiry-wall",
+          "semantic_id_hex": "0dd167361510ad40",
+          "surface_region": 1
+        }
+      ],
+      "sourceShaBound": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/hepatobiliary-gallbladder-cystic-duct-lumen.10d",
+        "sha256": "75443071ca8155328c431e7afd568709b13648230aa1b453036d7da3d5568cf5",
+        "bytes": 573312
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/sections/axial-gallbladder-fundus-neck.json",
+        "sha256": "141b078537ea27624f8267f2836c3fb84aa08928fb609b56dc3c52912045a47f",
+        "bytes": 1269
+      },
+      "wall_triangles": 3214,
+      "lumen_triangles": 3692,
+      "rosterControl": "axial-gallbladder-fundus-neck",
+      "planeAngleDegrees": 0
+    },
+    {
+      "sectionKey": "oblique-coronal-renal-pelvicalyceal-inquiry",
+      "label": "Coronal oblique through the pelvicalyceal collection region",
+      "plane_abcd": [
+        0,
+        0.28,
+        0.96,
+        0
+      ],
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-vascular-pelvicalyceal-lumen",
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-vascular-pelvicalyceal-lumen",
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.030250645239710033,
+              -0.02623477556306632,
+              0.007651809539227678
+            ],
+            "areaMm2": 586.0571247500001,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 586.0571247500001
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.030419685522138768,
+              -0.02018580446583879,
+              0.005887526302536314
+            ],
+            "areaMm2": 2773.0512852475003
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.030250645239710033,
+              -0.02623477556306632,
+              0.007651809539227678
+            ],
+            "areaMm2": 586.0571247500001
+          }
+        ],
+        "netTissueAreaMm2": 2186.9941604975
+      },
+      "reportedLumen": [
+        {
+          "first_index": 142023,
+          "index_count": 9372,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-vascular-pelvicalyceal-lumen",
+          "semantic_id_hex": "03ce231111c2a636",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 107283,
+          "index_count": 34740,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-collecting-wall",
+          "semantic_id_hex": "075d47568fa13d15",
+          "surface_region": 1
+        }
+      ],
+      "sourceShaBound": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/renal-vascular-pelvicalyceal-lumen.10d",
+        "sha256": "00ebc1a272153c6dc12f6184642bffccc423c5dc4463959e3f1106b1d870ebff",
+        "bytes": 390144
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/sections/oblique-coronal-renal-pelvicalyceal-inquiry.json",
+        "sha256": "a3e13fe52929e90ba005e343506a9e8d054809bc6808f6550d7ebc1c0b1600e5",
+        "bytes": 1252
+      },
+      "wall_triangles": 11580,
+      "lumen_triangles": 3124,
+      "rosterControl": "coronal-biliary-renal-inquiry",
+      "planeAngleDegrees": 16.26020470831196
+    },
+    {
+      "sectionKey": "sagittal-vascular-trajectory",
+      "label": "Exact sagittal renal arterial trajectory",
+      "plane_abcd": [
+        1,
+        0,
+        0,
+        -0.013
+      ],
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-arterial-vascular-companion-lumen",
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-arterial-vascular-companion-lumen",
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.013,
+              -0.013859996534056724,
+              -0.007277733185762671
+            ],
+            "areaMm2": 48.3342845538,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 48.3342845538
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.013,
+              -0.01675105119530343,
+              0.002352063458531162
+            ],
+            "areaMm2": 1253.5660287554
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.013,
+              -0.013859996534056724,
+              -0.007277733185762671
+            ],
+            "areaMm2": 48.3342845538
+          }
+        ],
+        "netTissueAreaMm2": 1205.2317442016001
+      },
+      "reportedLumen": [
+        {
+          "first_index": 171045,
+          "index_count": 2790,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-arterial-vascular-companion-lumen",
+          "semantic_id_hex": "0d95965e2f15d3d5",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 106893,
+          "index_count": 64152,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2:r3#renal-vascular-wall",
+          "semantic_id_hex": "021595e319e190e8",
+          "surface_region": 1
+        }
+      ],
+      "sourceShaBound": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/renal-arterial-vascular-companion-lumen.10d",
+        "sha256": "2faaa1135feeeb8d1183187eabf31eacc2eff6f8e1dd3b914ff5ad5e6d4ca413",
+        "bytes": 547968
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/sections/sagittal-vascular-trajectory.json",
+        "sha256": "fd903bcd2276f7d7e25e0ed19673bd09ec21cb0f68ca69663aada3b6f4d0b43e",
+        "bytes": 1253
+      },
+      "wall_triangles": 21384,
+      "lumen_triangles": 930,
+      "rosterControl": "sagittal-vascular-trajectory",
+      "planeAngleDegrees": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/anatomy.py",
+      "sha256": "4db202df3827231fe0430a07264983155097fdb20bbf89fa5e457998fd0cbc82",
+      "bytes": 1729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/benchmark.py",
+      "sha256": "8c921570c707180dd04d8c625351b330e43bc16daf024769097c7090fff72a8e",
+      "bytes": 14076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/native_pipeline.py",
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "bytes": 17051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/semantics.py",
+      "sha256": "43049c13205022b8098733fd4a57d35d2aac393e0da605d37ab61177817c17f0",
+      "bytes": 18311
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/replay.py",
+      "sha256": "2abace584196388a882bcb14fde7f5cd2ef7b2e332cab0a426de9bad5b4427e4",
+      "bytes": 6545
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/release.py",
+      "sha256": "00b20078a6d293c236067711ada239e8054e3bb32078a8aea915f23e5b039b3f",
+      "bytes": 8731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/selection.json",
+      "sha256": "9dfc4c987086d90402a1967929073c4995e0f3a58625bd3ffb8d251287e6dfb4",
+      "bytes": 7390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/canonical-pack.vibe",
+      "sha256": "6a2a5fd14eeeca55d7a4d4538d9636db287f2be67de451670b34c6b161c452e1",
+      "bytes": 3969
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/cavity-iri-gate.json",
+      "sha256": "78a3c93647be3bd382cf6a1a3cc1c8242b7d3085f3904b6f51f263af197caf06",
+      "bytes": 13825
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/element.compile.log",
+      "sha256": "b792ba0d920d45aae0176a088c52ece5963a0016237f5ec640c63919c98b061b",
+      "bytes": 877
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/element.n3",
+      "sha256": "e3858f91edfb3035cd3bb37c58118ead40ab351074755e880a8e5b6bb725e492",
+      "bytes": 198004
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/element.q42",
+      "sha256": "abaac621b463a5a131b15d28340207a2b9a522aa951498cab166937fd18ef9e3",
+      "bytes": 24692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/element.shacl.ttl",
+      "sha256": "d325d80f7b6d4d79d75968b7b00167ca7788f4b7e5dfbfc4f23c534fef850d7c",
+      "bytes": 1445
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/element.shex",
+      "sha256": "838820a54dc883d05cb3085ec16a4eec4d613614930c3dde8c4d73ec981acb0f",
+      "bytes": 613
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/field-topology.json",
+      "sha256": "4ff3c9b3026a1c2323ad326345a52ad6b0c8ecb823cc4801027d25e41d647b41",
+      "bytes": 9107
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/geometry-carryforward.json",
+      "sha256": "8898f31dda78748f650fd8b6ca68f01e7654251e85ebc4b7ba24be12c0c50dc8",
+      "bytes": 7473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/manifest.q42.yaml",
+      "sha256": "a3828008bd8f10fedc18ee9f62bfd942bca7ef834755b73ca45033f6ace00c0c",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/model-validation.json",
+      "sha256": "24d138b9ffd670b7a3977e10789b7b0d2a6a355c086803530ca15cc33918aced",
+      "bytes": 8453
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/pack.log",
+      "sha256": "bc67b6ea6c959e627b5ef09233f7e0430d875460655da1f64c7fcad2843d6fa3",
+      "bytes": 631
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/parameter-ledger.json",
+      "sha256": "63439ed5b1c3a3c4948d2167763fb246b1d122f76a8ac68be3bbb0c0b4c7486d",
+      "bytes": 4264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/partonomy-rules.n3",
+      "sha256": "e2e73c280a35b29c7186d1e21bfdaa64fd96400519522e5f6896676debf5c5e7",
+      "bytes": 379
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview.log",
+      "sha256": "7000f2604620ee4ae113d9985855d9503ac66e6a88011930f597f7c06c6cfba9",
+      "bytes": 138
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring-replay.json",
+      "sha256": "08723913ad35769d8c2d43b0eb146981354ba408ae564e6fff43095d495b3be0",
+      "bytes": 11527
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/source-register.json",
+      "sha256": "f85dd84904cbe20f77ede76772b65c9815504320fb8100ef047e0922241e0e64",
+      "bytes": 4884
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/species.md",
+      "sha256": "855cccdd8606082ba84b56d097dfe51b7feea909f95afe97083fd9fd0a44f67d",
+      "bytes": 1616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/strict-members.json",
+      "sha256": "85bb88246e728560d701d377b4ad6f9cf8a4f9c8ca1874984d3cfa348cd012f4",
+      "bytes": 9249
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/strict.log",
+      "sha256": "ec7e76c729bb5d4b0fcda5acf28ffd921df080c6e77fa116c0d89421d223f026",
+      "bytes": 447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/vault-readback.json",
+      "sha256": "8c2683046f7ff6619ef44a6e69434e7c29f234a889916aacbc083022052efa7d",
+      "bytes": 87843
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/verify-native.json",
+      "sha256": "1fe725daaa8df6679954ba7eb76f6b2a02c520baed52ce107b69aedab09f9e99",
+      "bytes": 5729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.compile.log",
+      "sha256": "bcc38a81999e8857d865aaa947d83c29d2e135609336955104aad9539c5bae9c",
+      "bytes": 1114
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.hmc",
+      "sha256": "eddf7b5112cb8c2dc323ddb70ef4f1662850fac76b065a4ceae6473288cc1bb1",
+      "bytes": 11402728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.html",
+      "sha256": "3bca171acb1b5d5ae8eb9e87c65645033667fddc805ea799339110688a1c64f7",
+      "bytes": 13160477
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.q42",
+      "sha256": "d85799fc94baa001775e1ad1d9521d59b0d4e4657b17fd10050e79bd314a7056",
+      "bytes": 24692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/element.n3",
+      "sha256": "e3858f91edfb3035cd3bb37c58118ead40ab351074755e880a8e5b6bb725e492",
+      "bytes": 198004
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/element.q42",
+      "sha256": "abaac621b463a5a131b15d28340207a2b9a522aa951498cab166937fd18ef9e3",
+      "bytes": 24692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/element.shacl.ttl",
+      "sha256": "d325d80f7b6d4d79d75968b7b00167ca7788f4b7e5dfbfc4f23c534fef850d7c",
+      "bytes": 1445
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/element.shex",
+      "sha256": "838820a54dc883d05cb3085ec16a4eec4d613614930c3dde8c4d73ec981acb0f",
+      "bytes": 613
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/hepatobiliary-gallbladder-cystic-duct-lumen.10d",
+      "sha256": "75443071ca8155328c431e7afd568709b13648230aa1b453036d7da3d5568cf5",
+      "bytes": 573312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/hepatobiliary-gallbladder-cystic-duct-lumen.sdfb",
+      "sha256": "dd186061341efd7236068b8d0a4fec84d177fb2f8c262d528363e85418a12394",
+      "bytes": 284608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/manifest.q42.yaml",
+      "sha256": "a3828008bd8f10fedc18ee9f62bfd942bca7ef834755b73ca45033f6ace00c0c",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/partonomy-rules.n3",
+      "sha256": "e2e73c280a35b29c7186d1e21bfdaa64fd96400519522e5f6896676debf5c5e7",
+      "bytes": 379
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/renal-arterial-vascular-companion-lumen.10d",
+      "sha256": "2faaa1135feeeb8d1183187eabf31eacc2eff6f8e1dd3b914ff5ad5e6d4ca413",
+      "bytes": 547968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/renal-arterial-vascular-companion-lumen.sdfb",
+      "sha256": "5db92940040f37b3be28d68d219fa5d84891de5be9823558591d0053359ca4ce",
+      "bytes": 398656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/renal-vascular-pelvicalyceal-lumen.10d",
+      "sha256": "00ebc1a272153c6dc12f6184642bffccc423c5dc4463959e3f1106b1d870ebff",
+      "bytes": 390144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/renal-vascular-pelvicalyceal-lumen.sdfb",
+      "sha256": "9584fd6a5576913dde7a3bfbfff771402287db7f9ad96a673eb5d8f99887e657",
+      "bytes": 240832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/source-register.json",
+      "sha256": "f85dd84904cbe20f77ede76772b65c9815504320fb8100ef047e0922241e0e64",
+      "bytes": 4884
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/species.md",
+      "sha256": "855cccdd8606082ba84b56d097dfe51b7feea909f95afe97083fd9fd0a44f67d",
+      "bytes": 1616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/vault-readback.json",
+      "sha256": "8c2683046f7ff6619ef44a6e69434e7c29f234a889916aacbc083022052efa7d",
+      "bytes": 87843
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.10d",
+      "sha256": "773ce612a2b788ff12409ae5e97aeef3e53dcb856b5fe981bca23048f0e4eb85",
+      "bytes": 577664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.q42",
+      "sha256": "d85799fc94baa001775e1ad1d9521d59b0d4e4657b17fd10050e79bd314a7056",
+      "bytes": 24692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.sdfb",
+      "sha256": "dd186061341efd7236068b8d0a4fec84d177fb2f8c262d528363e85418a12394",
+      "bytes": 284608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/front-view-assumed.png",
+      "sha256": "73afb7a27008a72e68266d398591ba4f334a000a64c413bf1276d74fa91fac90",
+      "bytes": 249484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/index.html",
+      "sha256": "a507f8b7cd7b61865542336e4895b862ed53c9a15dcf2922b4d1e7044aa5d8cb",
+      "bytes": 973072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/review-receipt.json",
+      "sha256": "bfd5d505e0185dd1b2fc1733f4cccc853b02cbffc9fcb233c316d9cb4cb24a51",
+      "bytes": 4006
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/side-view-assumed.png",
+      "sha256": "0abee97043eef7c8d365b1f7b92a453e48f4440f2f8e716a41a0013bb7151a77",
+      "bytes": 212528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/preview/three-quarter-view-assumed.png",
+      "sha256": "748a6bbbdc13dc8833886e52ccae9da11ba36b729c60fb9d47244a3a292258e7",
+      "bytes": 250464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/rights/authorship.n3",
+      "sha256": "50abb11fe50028381a3d0e2f1d5c967ecdf1266b60c497f964d609b248ee4537",
+      "bytes": 629
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/benchmark-score-receipt.json",
+      "sha256": "4a43012cb026bef55bdd5361e7649178ddc2b60670a530c7f4389fe640457df9",
+      "bytes": 40778
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/independent-audit.json",
+      "sha256": "e7491187bbd32865ff4a5c26fefd0129082d98f63324832dbb5f55b8e5c6b1ae",
+      "bytes": 11483
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/inverse-response-mechanism.n3",
+      "sha256": "a9f65495b267d702317c04e9b81289ddbdf46fcb4e4b8a3800bdc809be613475",
+      "bytes": 1479
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/inverse-response.p64",
+      "sha256": "da1f3ca48c5588a12f1eb3e95a75cb9c5f9c7377c9501a0a8bec1ab62c48e6cf",
+      "bytes": 1296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/mechanism-gate-receipt.json",
+      "sha256": "9487be14b14976549b518f257d435e530ca2d442d30ac73da0105ea68fa7dce5",
+      "bytes": 2907
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/signal-responsive-mechanism.n3",
+      "sha256": "b1067d7ff15c133017fe2152927a0141c0df532980e1adaeb56bc0507a83aa83",
+      "bytes": 1487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/signal-responsive.p64",
+      "sha256": "081db5762519519bf90434b85b4086fb2565299dbef1ff6dd73bbb5991dc257b",
+      "bytes": 1296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/steady-baseline-mechanism.n3",
+      "sha256": "4049921d177ca8413efc5326000b81b986dd73de4fc085663a5699b8b39d428f",
+      "bytes": 1477
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/steady-baseline.p64",
+      "sha256": "ded76550194a6a31be7cb53c860a27550f2fce9616a67f44d8fb369cf66c8a6b",
+      "bytes": 1296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/synthetic-cohort.json",
+      "sha256": "e18a1e971cf8397e3d56a56526c577142d0dd010ac0b974772aec6fce7f07407",
+      "bytes": 6766
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/scoring/window-policy.json",
+      "sha256": "b1831efb0fbffed185f77160d4b7bc711c27379112e2b4434eb45b0dbdbf6943",
+      "bytes": 899
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/strict/wellfair-bitemporal-clinical-trajectory-and-p64-epistemic-hypothesis-scoring-dyad-skl2.hmc",
+      "sha256": "eddf7b5112cb8c2dc323ddb70ef4f1662850fac76b065a4ceae6473288cc1bb1",
+      "bytes": 11402728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/anatomy.py",
+      "sha256": "4db202df3827231fe0430a07264983155097fdb20bbf89fa5e457998fd0cbc82",
+      "bytes": 1729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/benchmark.py",
+      "sha256": "8c921570c707180dd04d8c625351b330e43bc16daf024769097c7090fff72a8e",
+      "bytes": 14076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/native-field-0.vibe",
+      "sha256": "35bd8b82ee4dfc340d7972724111cd95fc9eef297c3a5bf1c9ecdb82371b4486",
+      "bytes": 238695
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/native-field-1.vibe",
+      "sha256": "9d399c538484a6cefe6f4fc4ed1ea1c7ff84d79e16c9e032157030a1a94983d6",
+      "bytes": 234437
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/native-field-2-refined.vibe",
+      "sha256": "74cefea79bd5a3bb0f2b4f53fd6125cf0b34cd1a5b7ba2285659352610fe6984",
+      "bytes": 233450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/native-geometry.vibe",
+      "sha256": "cc0a0e7b13a1093f3a37713d218e3a2e4b159efd72d7ad1937cb6ae29096693e",
+      "bytes": 233668
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/native_pipeline.py",
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "bytes": 17051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/release.py",
+      "sha256": "00b20078a6d293c236067711ada239e8054e3bb32078a8aea915f23e5b039b3f",
+      "bytes": 8731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/replay.py",
+      "sha256": "2abace584196388a882bcb14fde7f5cd2ef7b2e332cab0a426de9bad5b4427e4",
+      "bytes": 6545
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/authoring/semantics.py",
+      "sha256": "43049c13205022b8098733fd4a57d35d2aac393e0da605d37ab61177817c17f0",
+      "bytes": 18311
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/axial-gallbladder-fundus-neck-wall.10d",
+      "sha256": "61c19b8a68d2146b325a0eb52113f9b7c02253600abe270843a71fc784377546",
+      "bytes": 210560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/coronal-biliary-renal-inquiry.10d",
+      "sha256": "f68f0391fdf444c1f207336a522240d60ceb956d00b57a64bf08f847e34915ee",
+      "bytes": 151616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/folded-cystic-duct-biliary-continuity.10d",
+      "sha256": "bc61b86ce3c50ace24ba8ea1e0f17f614cafaa011cc4bc0aa5b1c878d281d559",
+      "bytes": 71360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/kidney.10d",
+      "sha256": "3867b3406a87504b2a2de79542978f5a64cee3c039dad56524703bb8ef9df74e",
+      "bytes": 148224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/oblique-coronal-renal-pelvicalyceal-inquiry-wall.10d",
+      "sha256": "f43e43b1b90bdef6ca2984948aa1e9c195cc37bd6fb172b2b9c6343bb90819df",
+      "bytes": 95168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/renal_artery.10d",
+      "sha256": "a60aed1b9798119d3baa2858292d6f84013a1719993195c807a960f5cd2eca49",
+      "bytes": 31168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/renal_pelvis.10d",
+      "sha256": "327505b73589bec2452048841244225bbaa2445d0b1d467ac25cd34b1baf4814",
+      "bytes": 46272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/details/sagittal-vascular-trajectory-wall.10d",
+      "sha256": "5cc4e305794b2abc347a4d176bfa42909facd1f93b9f18c501e6a319d6264f7f",
+      "bytes": 27200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/rights/authorship.n3",
+      "sha256": "50abb11fe50028381a3d0e2f1d5c967ecdf1266b60c497f964d609b248ee4537",
+      "bytes": 629
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/benchmark-score-receipt.json",
+      "sha256": "4a43012cb026bef55bdd5361e7649178ddc2b60670a530c7f4389fe640457df9",
+      "bytes": 40778
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/independent-audit.json",
+      "sha256": "e7491187bbd32865ff4a5c26fefd0129082d98f63324832dbb5f55b8e5c6b1ae",
+      "bytes": 11483
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/inverse-response-mechanism.n3",
+      "sha256": "a9f65495b267d702317c04e9b81289ddbdf46fcb4e4b8a3800bdc809be613475",
+      "bytes": 1479
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/inverse-response.p64",
+      "sha256": "da1f3ca48c5588a12f1eb3e95a75cb9c5f9c7377c9501a0a8bec1ab62c48e6cf",
+      "bytes": 1296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/mechanism-gate-receipt.json",
+      "sha256": "9487be14b14976549b518f257d435e530ca2d442d30ac73da0105ea68fa7dce5",
+      "bytes": 2907
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/signal-responsive-mechanism.n3",
+      "sha256": "b1067d7ff15c133017fe2152927a0141c0df532980e1adaeb56bc0507a83aa83",
+      "bytes": 1487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/signal-responsive.p64",
+      "sha256": "081db5762519519bf90434b85b4086fb2565299dbef1ff6dd73bbb5991dc257b",
+      "bytes": 1296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/steady-baseline-mechanism.n3",
+      "sha256": "4049921d177ca8413efc5326000b81b986dd73de4fc085663a5699b8b39d428f",
+      "bytes": 1477
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/steady-baseline.p64",
+      "sha256": "ded76550194a6a31be7cb53c860a27550f2fce9616a67f44d8fb369cf66c8a6b",
+      "bytes": 1296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/synthetic-cohort.json",
+      "sha256": "e18a1e971cf8397e3d56a56526c577142d0dd010ac0b974772aec6fce7f07407",
+      "bytes": 6766
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/scoring/window-policy.json",
+      "sha256": "b1831efb0fbffed185f77160d4b7bc711c27379112e2b4434eb45b0dbdbf6943",
+      "bytes": 899
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/sections/axial-gallbladder-fundus-neck.json",
+      "sha256": "141b078537ea27624f8267f2836c3fb84aa08928fb609b56dc3c52912045a47f",
+      "bytes": 1269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/sections/oblique-coronal-renal-pelvicalyceal-inquiry.json",
+      "sha256": "a3e13fe52929e90ba005e343506a9e8d054809bc6808f6550d7ebc1c0b1600e5",
+      "bytes": 1252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/canonical-verified/export/sections/sagittal-vascular-trajectory.json",
+      "sha256": "fd903bcd2276f7d7e25e0ed19673bd09ec21cb0f68ca69663aada3b6f4d0b43e",
+      "bytes": 1253
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/rt-conditions-wellfair-scoring-r3/finalize.py",
+      "sha256": "3c039480a4aa3f6002dcfecb10fe7c705203f80d38cdfb76054c89e6fe70cc81",
+      "bytes": 5284
+    }
+  ]
+}
